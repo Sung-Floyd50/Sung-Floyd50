@@ -1,16 +1,19 @@
-## Hi there 👋
+# Yo, I'm Sung-Floyd50
 
-<!--
-**Sung-Floyd50/Sung-Floyd50** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst who is into philosophy and comics
 
-Here are some ideas to get you started:
+> Hey there! I'm a graphics programmer. Big on calligraphy. Learning Thai.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Into fountain pens. Collecting hobbies faster than time.
+
+**What do you do?**
+I'm a data analyst. Code. Coffee. Repeat. Based in Salt Lake City, United States.
+
+**What are you working on right now?**
+Building a tool that scratches my own itch; Exploring open source.
+
+**What do you work with?**
+SQL, C & Linux, Bash, TypeScript & React, Python, Go & Rust.
+
+_That's all for now — have a great day._
